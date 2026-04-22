@@ -1,6 +1,6 @@
 function doubleSquareRootOf(num: number): number {
-  // your code here
-  return 0;
+  // 1 . Calculamos laraiz cuadrada y el resultado lo multiplicoamos por 2 
+  return Math.sqrt(num) * 2;
 }
 
 export {};
