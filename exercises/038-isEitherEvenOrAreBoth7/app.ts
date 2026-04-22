@@ -1,6 +1,4 @@
-function isEitherEvenOrAreBoth7(num1: number, num2: number): boolean {
-  // your code here
-  return false;
+function computePerimeterOfARectangle(length, width) {
+  let perimeter = 2 * ( length + width);
+  return perimeter
 }
-
-export {};

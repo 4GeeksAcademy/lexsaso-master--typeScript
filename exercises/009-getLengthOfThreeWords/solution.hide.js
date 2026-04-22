@@ -7,5 +7,4 @@ function getLengthOfThreeWords(word1, word2, word3) {
   return sumOfLengths;
 }
 
-let output = getLengthOfThreeWords('some', 'other', 'words');
-console.log(output); // --> 14
+export default getLengthOfThreeWords;

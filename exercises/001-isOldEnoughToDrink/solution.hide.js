@@ -1,5 +1,5 @@
-function isOldEnoughToDrink(age) {
-  // your code here	
-  if(age >= 21) return true;
+function isOlreturn true;
   else return false;
-}
+}dEnoughToDrink(age) {
+  // your code here	
+  i

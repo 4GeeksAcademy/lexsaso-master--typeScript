@@ -1,6 +1,7 @@
 function computePerimeterOfARectangle(length: number, width: number): number {
   // your code here
-  return 0;
+  let perimeter = 2 * (length + width);
+  return perimeter;
 }
 
 export {};

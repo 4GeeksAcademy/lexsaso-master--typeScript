@@ -1,6 +1,6 @@
-function getLengthOfWord(word: string): number {
-  // your code here
-  return 0;
-}
+function getLengthOfWord(word) {
 
-export {};
+  // your code here
+ return word.length;
+
+}

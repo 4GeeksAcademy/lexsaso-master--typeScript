@@ -1,4 +1,4 @@
+"use strict";
 function getFullName(firstName, lastName) {
-  // your code here
-  return '';
+    return firstName + " " + lastName;
 }
