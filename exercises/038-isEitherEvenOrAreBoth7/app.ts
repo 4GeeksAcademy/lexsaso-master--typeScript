@@ -1,4 +1,17 @@
-function computePerimeterOfARectangle(length, width) {
-  let perimeter = 2 * ( length + width);
-  return perimeter
+function isEitherEvenOrAreBoth7(num1: number, num2: number): boolean {
+ // 1. ¿num1 es par? (num1 % 2 === 0)
+  // 2. ¿num2 es par? (num2 % 2 === 0)
+   // 3. ¿Ambos son 7? (num1 === 7 && num2 === 7)
+   if (num1 % 2 === 0 || num2 % 2 === 0 || (num1 === 7 && num2 === 7)) {
+    return true;
+     } else {
+
+        return false;
+
+    }
+
 }
+
+
+
+export {};

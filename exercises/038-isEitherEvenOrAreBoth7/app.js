@@ -1,4 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function isEitherEvenOrAreBoth7(num1, num2) {
-  // your code here
-  return false;
+    // 1. ¿num1 es par? (num1 % 2 === 0)
+    // 2. ¿num2 es par? (num2 % 2 === 0)
+    // 3. ¿Ambos son 7? (num1 === 7 && num2 === 7)
+    if (num1 % 2 === 0 || num2 % 2 === 0 || (num1 === 7 && num2 === 7)) {
+        return true;
+    }
+    else {
+        return false;
+    }
 }
